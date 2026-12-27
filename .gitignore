@@ -1,0 +1,9 @@
+# stiahnutá stránka SZĽH – nie je súčasť kódu
+cache/
+
+# lokálne testy
+*.ics
+*.html
+!index.php
+
+.DS_Store

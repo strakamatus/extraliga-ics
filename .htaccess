@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# /snv.ics -> index.php?team=snv
+RewriteRule ^([A-Za-z]{2,4})\.ics$ index.php?team=$1 [L,QSA]
+
+# cache priečinok nie je verejný
+RewriteRule ^cache(/|$) - [F,L]
+
+AddDefaultCharset UTF-8
